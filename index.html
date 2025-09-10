@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MateDesigners</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #000;
+    }
+
+    /* Шапка */
+    header {
+      background: #333;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+    }
+
+    header .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 16px;
+    }
+
+    /* Заголовок */
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin: 10px 0 0 0;
+      font-weight: bold;
+    }
+
+    /* Карточки */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px 50px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 15px;
+      font-size: 18px;
+    }
+
+    .card p {
+      margin: 0 15px 15px 15px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    /* Подвал */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Шапка -->
+  <header>
+    <div class="logo">⚪</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Work</a>
+      <a href="#">Blog</a>
+    </nav>
+  </header>
+
+  <!-- Заголовок -->
+  <section class="hero">
+    <h1>We are your</h1>
+    <h2>MateDesigners</h2>
+  </section>
+
+  <!-- Карточки -->
+  <section class="cards">
+    <div class="card">
+      <img src="https://picsum.photos/id/1011/400/250" alt="">
+      <h3>Ghost UXWriter</h3>
+      <p>At all of us, designers, at least once per career became an illustrator, copywriter...</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/id/1015/400/250" alt="">
+      <h3>Content Reel</h3>
+      <p>At all of us, designers, at least once per career became an illustrator, copywriter...</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/id/1016/400/250" alt="">
+      <h3>Status Annotations</h3>
+      <p>At all of us, designers, at least once per career became an illustrator, copywriter...</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/id/1018/400/250" alt="">
+      <h3>Ghost UXWriter</h3>
+      <p>At all of us, designers, at least once per career became an illustrator, copywriter...</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/id/1020/400/250" alt="">
+      <h3>Content Reel</h3>
+      <p>At all of us, designers, at least once per career became an illustrator, copywriter...</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/id/1024/400/250" alt="">
+      <h3>Status Annotations</h3>
+      <p>At all of us, designers, at least once per career became an illustrator, copywriter...</p>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Work</a>
+      <a href="#">Blog</a>
+    </nav>
+  </footer>
+</body>
+</html>
